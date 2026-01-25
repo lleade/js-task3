@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Document</title>
+    <style>
+      table {
+        border-collapse: collapse;
+      }
+      td {
+        padding: 20px;
+        border: 2px solid #333;
+      }
+      .green {
+        background: #2bb34a;
+      }
+    </style>
+  </head>
+  <body>
+    <h2>TASK-1</h2>
+    <table id="cdv1"></table>
+    <h2>TASK-2</h2>
+    <table id="cdv2"></table>
+    <h2>TASK-3</h2>
+    <table id="cdv3"></table>
+    <h2>TASK-4</h2>
+    <table id="cdv4"></table>
+    <h2>TASK-5</h2>
+    <table id="cdv5"></table>
+    <h2>TASK-6</h2>
+    <table id="cdv6"></table>
+    <h2>TASK-7</h2>
+    <table id="cdv7"></table>
+    <h2>TASK-8</h2>
+    <table id="cdv8"></table>
+
+    <script>
+      // TASK 1
+      const cdv1 = document.getElementById("cdv1");
+      let kod = "";
+      let x = 1;
+      for (let i = 1; i <= 5; i++) {
+        kod += "<tr>";
+        for (let j = 1; j <= 5; j++) {
+          let cell = x++;
+          kod += `<td>${cell}</td>`;
+        }
+        kod += "</tr>";
+      }
+
+      cdv1.innerHTML = kod;
+
+      // TASK 2
+      const cdv2 = document.getElementById("cdv2");
+      let kod2 = "";
+      let x2 = 1;
+      for (let i = 1; i <= 5; i++) {
+        kod2 += "<tr>";
+        for (let j = 1; j <= 5; j++) {
+          let cell2 = (i + j) % 2;
+          kod2 += `<td>${cell2}</td>`;
+        }
+        kod2 += "</tr>";
+      }
+
+      cdv2.innerHTML = kod2;
+
+      // TASK 3
+      const cdv3 = document.getElementById("cdv3");
+      let kod3 = "";
+      let x3 = 1;
+      for (let i = 1; i <= 5; i++) {
+        kod3 += "<tr>";
+        for (let j = 1; j <= 5; j++) {
+          let cell3 = i + j - 1;
+          kod3 += `<td>${cell3}</td>`;
+        }
+        kod3 += "</tr>";
+      }
+
+      cdv3.innerHTML = kod3;
+
+      // TASK 4
+      const cdv4 = document.getElementById("cdv4");
+      let kod4 = "";
+      let x4 = 1;
+      for (let i = 1; i <= 5; i++) {
+        kod4 += "<tr>";
+        for (let j = 1; j <= 5; j++) {
+          let cell4 = j;
+          kod4 += `<td>${cell4}</td>`;
+        }
+        kod4 += "</tr>";
+      }
+
+      cdv4.innerHTML = kod4;
+
+      // TASK 5
+      const cdv5 = document.getElementById("cdv5");
+      let kod5 = "";
+      let x5 = 1;
+      for (let i = 1; i <= 5; i++) {
+        kod5 += "<tr>";
+        for (let j = 1; j <= 5; j++) {
+          let cell5 = j <= i ? j : "";
+          kod5 += `<td>${cell5}</td>`;
+        }
+        kod5 += "</tr>";
+      }
+
+      cdv5.innerHTML = kod5;
+
+      // TASK 6
+      const cdv6 = document.getElementById("cdv6");
+      let kod6 = "";
+      for (let i = 1; i <= 5; i++) {
+        kod6 += "<tr>";
+        for (let j = 1; j <= 5; j++) {
+          let cell6 = j % 2 !== 0 ? j : "";
+          kod6 += `<td>${cell6}</td>`;
+        }
+        kod6 += "</tr>";
+      }
+
+      cdv6.innerHTML = kod6;
+
+      // TASK 7
+      const cdv7 = document.getElementById("cdv7");
+      let kod7 = "";
+      let x7 = 1;
+      for (let i = 1; i <= 5; i++) {
+        kod7 += "<tr>";
+        for (let j = 1; j <= 5; j++) {
+          if ((i + j) % 2 === 0) {
+            kod7 += `<td>${x7}</td>`;
+            x7 += 2;
+          } else {
+            kod7 += `<td></td>`;
+          }
+        }
+        kod7 += "</tr>";
+      }
+
+      cdv7.innerHTML = kod7;
+
+      //  TASK 8
+      const cdv8 = document.getElementById("cdv8");
+      let kod8 = "";
+
+      for (let i = 1; i <= 7; i++) {
+        let x8 = 1;
+        kod8 += "<tr>";
+        for (let j = 1; j <= 7; j++) {
+          let cell8 =
+            (i <= j && i + j <= 8) || (i >= j && i + j >= 8)
+              ? j < 4
+                ? x8++
+                : x8--
+              : "";
+          kod8 += `<td>${cell8}</td>`;
+        }
+        kod8 += "</tr>";
+      }
+
+      cdv8.innerHTML = kod8;
+    </script>
+  </body>
+</html>
